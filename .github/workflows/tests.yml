@@ -1,0 +1,24 @@
+name: tests
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r pipeline/requirements.txt
+      - run: python -m playwright install --with-deps chromium
+      - name: Tests
+        run: python -m unittest discover tests
+      - name: Demo on invented businesses
+        run: python demo.py
+      - name: Demo made one draft and skipped two
+        run: python -c "import pathlib; log = pathlib.Path('output/agent-b-log.txt').read_text(encoding='utf-8'); assert pathlib.Path('output/drafts/groenhof-tuinen.txt').exists(); assert log.count('SKIPPED') == 2, log; print(log)"

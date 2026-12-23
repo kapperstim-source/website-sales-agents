@@ -61,6 +61,8 @@ python demo.py
 python -m unittest discover tests
 ```
 
+GitHub runs the tests and the demo on Linux and macOS after every change. I run them on Windows.
+
 `demo.py` runs the live pipeline on eight invented businesses. One becomes a draft:
 
 | Invented business | What happens |
