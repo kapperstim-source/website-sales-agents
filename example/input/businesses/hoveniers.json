@@ -1,0 +1,90 @@
+[
+ {
+  "naam": "Groenhof Tuinen",
+  "website": "http://groenhof-tuinen.example",
+  "domein": "groenhof-tuinen.example",
+  "email": null,
+  "telefoon": null,
+  "straat": null,
+  "postcode": null,
+  "plaats": "Voorbeeldstad",
+  "branche": "hoveniers"
+ },
+ {
+  "naam": "Berkenpad Hoveniers",
+  "website": "http://berkenpad-hoveniers.example",
+  "domein": "berkenpad-hoveniers.example",
+  "email": null,
+  "telefoon": null,
+  "straat": null,
+  "postcode": null,
+  "plaats": "Voorbeelddorp",
+  "branche": "hoveniers"
+ },
+ {
+  "naam": "Lindelaan Groen",
+  "website": "http://lindelaan-groen.example",
+  "domein": "lindelaan-groen.example",
+  "email": null,
+  "telefoon": null,
+  "straat": null,
+  "postcode": null,
+  "plaats": "Voorbeeldhaven",
+  "branche": "hoveniers"
+ },
+ {
+  "naam": "Kaalgroen",
+  "website": "http://kaalgroen.example",
+  "domein": "kaalgroen.example",
+  "email": null,
+  "telefoon": null,
+  "straat": null,
+  "postcode": null,
+  "plaats": null,
+  "branche": "hoveniers"
+ },
+ {
+  "naam": "Moderntuin",
+  "website": "http://moderntuin.example",
+  "domein": "moderntuin.example",
+  "email": null,
+  "telefoon": null,
+  "straat": null,
+  "postcode": null,
+  "plaats": "Voorbeeldstad",
+  "branche": "hoveniers"
+ },
+ {
+  "naam": "Bouwpakket Tuinen",
+  "website": "http://bouwpakket-tuinen.example",
+  "domein": "bouwpakket-tuinen.example",
+  "email": null,
+  "telefoon": null,
+  "straat": null,
+  "postcode": null,
+  "plaats": "Voorbeeldstad",
+  "branche": "hoveniers"
+ },
+ {
+  "naam": "Oudeschuur Hoveniers",
+  "website": "http://oudeschuur-hoveniers.example",
+  "domein": "oudeschuur-hoveniers.example",
+  "email": null,
+  "telefoon": null,
+  "straat": null,
+  "postcode": null,
+  "plaats": null,
+  "branche": "hoveniers"
+ },
+ {
+  "naam": "Nooitmeer Tuinen",
+  "website": "http://nooitmeer-tuinen.example",
+  "domein": "nooitmeer-tuinen.example",
+  "email": null,
+  "telefoon": null,
+  "straat": null,
+  "postcode": null,
+  "plaats": "Voorbeeldstad",
+  "branche": "hoveniers"
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "domein": "groenhof-tuinen.example",
+  "bedrijf": "Groenhof Tuinen",
+  "plaats": "Voorbeeldstad",
+  "branche": "hoveniers",
+  "score": 99,
+  "belang": [
+   "offerteknop"
+  ],
+  "aan": "info@groenhof-tuinen.example",
+  "onderwerp": "Voorbeeld van een nieuwe website voor Groenhof Tuinen",
+  "tekst": "Beste heer/mevrouw,\n\nMijn naam is Afzender Voorbeeld. Ik bouw websites voor ondernemers. Toen ik naar hoveniers rond Voorbeeldstad keek, kwam ik uw website tegen.\n\nUw eigen teksten, foto's en logo zijn een mooie basis. Ik was benieuwd hoe dat eruit zou zien in een nieuw jasje, dus ik heb alvast een voorbeeld gemaakt. Zo ziet de homepage eruit:\n\n[[AFBEELDING – eerst afwerken, nog niet versturen]]\n\nHet hele voorbeeld staat op mijn eigen website, zodat u het ook op uw telefoon kunt bekijken: <demo-adres-nog-in-te-vullen>\n\nWat u erin terugziet:\n- de site past zich aan elk scherm aan, of dat nu een telefoon, tablet of laptop is;\n- uw telefoonnummer bovenaan elke pagina, met één tik te bellen;\n- een eigen omschrijving voor Google, zodat u meer invloed heeft op wat mensen in de zoekresultaten lezen.\n\nHet is een eerste opzet (er staat nog een balkje op dat het een voorbeeld is), en de teksten over uw diensten passen we samen aan.\n\nWat het kost: € 750 eenmalig voor de complete site. U krijgt alle bestanden mee. Met die bouwprijs zit ik onder wat freelancers (€ 800 tot € 4.000) en bureaus (€ 1.500 tot € 5.000) meestal rekenen, omdat ik mijn eerste opdrachten aan het opbouwen ben. U betaalt pas na oplevering en het domein blijft op uw naam.\n\nIk ben benieuwd wat u ervan vindt. U kunt gewoon op deze mail reageren. En heeft u er geen behoefte aan, laat het dan even weten, dan hoort u niets meer van mij.\n\nMet vriendelijke groet,\n\nAfzender Voorbeeld\nVoorbeeld Webstudio · webstudio.example\nKvK 00000000\nafzender@webstudio.example\n",
+  "html": "<div>Beste heer/mevrouw,</div><div><br></div><div>Mijn naam is Afzender Voorbeeld. Ik bouw websites voor ondernemers. Toen ik naar hoveniers rond Voorbeeldstad keek, kwam ik uw website tegen.</div><div><br></div><div>Uw eigen teksten, foto's en logo zijn een mooie basis. Ik was benieuwd hoe dat eruit zou zien in een nieuw jasje, dus ik heb alvast een voorbeeld gemaakt. Zo ziet de homepage eruit:</div><div><br></div><div>[[AFBEELDING – eerst afwerken, nog niet versturen]]</div><div><br></div><div>Het hele voorbeeld staat op mijn eigen website, zodat u het ook op uw telefoon kunt bekijken: &lt;demo-adres-nog-in-te-vullen&gt;</div><div><br></div><div>Wat u erin terugziet:<br>- de site past zich aan elk scherm aan, of dat nu een telefoon, tablet of laptop is;<br>- uw telefoonnummer bovenaan elke pagina, met één tik te bellen;<br>- een eigen omschrijving voor Google, zodat u meer invloed heeft op wat mensen in de zoekresultaten lezen.</div><div><br></div><div>Het is een eerste opzet (er staat nog een balkje op dat het een voorbeeld is), en de teksten over uw diensten passen we samen aan.</div><div><br></div><div>Wat het kost: € 750 eenmalig voor de complete site. U krijgt alle bestanden mee. Met die bouwprijs zit ik onder wat freelancers (€ 800 tot € 4.000) en bureaus (€ 1.500 tot € 5.000) meestal rekenen, omdat ik mijn eerste opdrachten aan het opbouwen ben. U betaalt pas na oplevering en het domein blijft op uw naam.</div><div><br></div><div>Ik ben benieuwd wat u ervan vindt. U kunt gewoon op deze mail reageren. En heeft u er geen behoefte aan, laat het dan even weten, dan hoort u niets meer van mij.</div><div><br></div><div>Met vriendelijke groet,</div><div><br></div><div>Afzender Voorbeeld<br>Voorbeeld Webstudio · <a href=\"https://webstudio.example\">webstudio.example</a><br>KvK 00000000<br><a href=\"mailto:afzender@webstudio.example\">afzender@webstudio.example</a></div>",
+  "demo": "https://<demo-adres-nog-in-te-vullen>",
+  "demo_bron": "https://<demo-adres-nog-in-te-vullen>",
+  "punten": [
+   "op een telefoon wordt de hele site verkleind weergegeven: knijpen en schuiven om iets te lezen — en het meeste bezoek komt via de telefoon",
+   "de pagina is gebouwd met opmaaktechniek uit de jaren 2000 (<font>-tags); browsers tonen dat steeds slordiger",
+   "de pagina-indeling is met tabellen gemaakt, wat op een telefoon niet meeschaalt"
+  ],
+  "aandacht": [],
+  "map": "output\\klanten\\groenhof-tuinen",
+  "screenshot": "output\\klanten\\groenhof-tuinen\\screens\\index-mobiel.png",
+  "seconden": 16
+ },
+ {
+  "domein": "berkenpad-hoveniers.example",
+  "bedrijf": "Berkenpad Hoveniers",
+  "plaats": "Voorbeelddorp",
+  "branche": "hoveniers",
+  "score": 80,
+  "belang": [],
+  "aan": "leaflet@1.7.1",
+  "onderwerp": "Voorbeeld van een nieuwe website voor Berkenpad Hoveniers",
+  "tekst": "Beste heer/mevrouw,\n\nMijn naam is Afzender Voorbeeld. Ik bouw websites voor ondernemers. Toen ik naar hoveniers rond Voorbeelddorp keek, kwam ik uw website tegen.\n\nUw eigen teksten en foto's zijn een mooie basis. Ik was benieuwd hoe dat eruit zou zien in een nieuw jasje, dus ik heb alvast een voorbeeld gemaakt. Zo ziet de homepage eruit:\n\n[[AFBEELDING – eerst afwerken, nog niet versturen]]\n\nHet hele voorbeeld staat op mijn eigen website, zodat u het ook op uw telefoon kunt bekijken: <demo-adres-nog-in-te-vullen>\n\nWat u erin terugziet:\n- de site past zich aan elk scherm aan, of dat nu een telefoon, tablet of laptop is;\n- uw telefoonnummer bovenaan elke pagina, met één tik te bellen;\n- een eigen omschrijving voor Google, zodat u meer invloed heeft op wat mensen in de zoekresultaten lezen.\n\nHet is een eerste opzet (er staat nog een balkje op dat het een voorbeeld is), en de teksten over uw diensten passen we samen aan.\n\nWat het kost: € 750 eenmalig voor de complete site. U krijgt alle bestanden mee. Met die bouwprijs zit ik onder wat freelancers (€ 800 tot € 4.000) en bureaus (€ 1.500 tot € 5.000) meestal rekenen, omdat ik mijn eerste opdrachten aan het opbouwen ben. U betaalt pas na oplevering en het domein blijft op uw naam.\n\nIk ben benieuwd wat u ervan vindt. U kunt gewoon op deze mail reageren. En heeft u er geen behoefte aan, laat het dan even weten, dan hoort u niets meer van mij.\n\nMet vriendelijke groet,\n\nAfzender Voorbeeld\nVoorbeeld Webstudio · webstudio.example\nKvK 00000000\nafzender@webstudio.example\n",
+  "html": "<div>Beste heer/mevrouw,</div><div><br></div><div>Mijn naam is Afzender Voorbeeld. Ik bouw websites voor ondernemers. Toen ik naar hoveniers rond Voorbeelddorp keek, kwam ik uw website tegen.</div><div><br></div><div>Uw eigen teksten en foto's zijn een mooie basis. Ik was benieuwd hoe dat eruit zou zien in een nieuw jasje, dus ik heb alvast een voorbeeld gemaakt. Zo ziet de homepage eruit:</div><div><br></div><div>[[AFBEELDING – eerst afwerken, nog niet versturen]]</div><div><br></div><div>Het hele voorbeeld staat op mijn eigen website, zodat u het ook op uw telefoon kunt bekijken: &lt;demo-adres-nog-in-te-vullen&gt;</div><div><br></div><div>Wat u erin terugziet:<br>- de site past zich aan elk scherm aan, of dat nu een telefoon, tablet of laptop is;<br>- uw telefoonnummer bovenaan elke pagina, met één tik te bellen;<br>- een eigen omschrijving voor Google, zodat u meer invloed heeft op wat mensen in de zoekresultaten lezen.</div><div><br></div><div>Het is een eerste opzet (er staat nog een balkje op dat het een voorbeeld is), en de teksten over uw diensten passen we samen aan.</div><div><br></div><div>Wat het kost: € 750 eenmalig voor de complete site. U krijgt alle bestanden mee. Met die bouwprijs zit ik onder wat freelancers (€ 800 tot € 4.000) en bureaus (€ 1.500 tot € 5.000) meestal rekenen, omdat ik mijn eerste opdrachten aan het opbouwen ben. U betaalt pas na oplevering en het domein blijft op uw naam.</div><div><br></div><div>Ik ben benieuwd wat u ervan vindt. U kunt gewoon op deze mail reageren. En heeft u er geen behoefte aan, laat het dan even weten, dan hoort u niets meer van mij.</div><div><br></div><div>Met vriendelijke groet,</div><div><br></div><div>Afzender Voorbeeld<br>Voorbeeld Webstudio · <a href=\"https://webstudio.example\">webstudio.example</a><br>KvK 00000000<br><a href=\"mailto:afzender@webstudio.example\">afzender@webstudio.example</a></div>",
+  "demo": "https://<demo-adres-nog-in-te-vullen>",
+  "demo_bron": "https://<demo-adres-nog-in-te-vullen>",
+  "punten": [
+   "op een telefoon wordt de hele site verkleind weergegeven: knijpen en schuiven om iets te lezen — en het meeste bezoek komt via de telefoon",
+   "de pagina is gebouwd met opmaaktechniek uit de jaren 2000 (<font>-tags); browsers tonen dat steeds slordiger",
+   "onderaan de site staat nog '© 2013'; een bezoeker leest dat als 'hier is al jaren niets aan gedaan'"
+  ],
+  "aandacht": [
+   "geen logo gevonden — bedrijfsnaam staat als tekst",
+   "maar 1 foto's bruikbaar",
+   "e-mailadres hoort bij een ander domein (1.7.1) — controleren of dit echt van dit bedrijf is",
+   "diensten zijn standaardteksten voor de branche (stonden niet op hun site)"
+  ],
+  "map": "output\\klanten\\berkenpad-hoveniers",
+  "screenshot": "output\\klanten\\berkenpad-hoveniers\\screens\\index-mobiel.png",
+  "seconden": 14
+ },
+ {
+  "domein": "lindelaan-groen.example",
+  "bedrijf": "Lindelaan Groen",
+  "plaats": "Voorbeeldhaven",
+  "branche": "hoveniers",
+  "score": 80,
+  "belang": [],
+  "aan": "info@lindelaan-groen.example",
+  "onderwerp": "Voorbeeld van een nieuwe website voor Lindelaan Groen",
+  "tekst": "Beste heer/mevrouw,\n\nMijn naam is Afzender Voorbeeld. Ik bouw websites voor ondernemers. Toen ik naar hoveniers rond Voorbeeldhaven keek, kwam ik uw website tegen.\n\nUw eigen teksten en foto's zijn een mooie basis. Ik was benieuwd hoe dat eruit zou zien in een nieuw jasje, dus ik heb alvast een voorbeeld gemaakt. Zo ziet de homepage eruit:\n\n[[AFBEELDING – eerst afwerken, nog niet versturen]]\n\nHet hele voorbeeld staat op mijn eigen website, zodat u het ook op uw telefoon kunt bekijken: <demo-adres-nog-in-te-vullen>\n\nWat u erin terugziet:\n- de site past zich aan elk scherm aan, of dat nu een telefoon, tablet of laptop is;\n- uw telefoonnummer bovenaan elke pagina, met één tik te bellen;\n- een eigen omschrijving voor Google, zodat u meer invloed heeft op wat mensen in de zoekresultaten lezen.\n\nHet is een eerste opzet (er staat nog een balkje op dat het een voorbeeld is), en de teksten over uw diensten passen we samen aan.\n\nWat het kost: € 750 eenmalig voor de complete site. U krijgt alle bestanden mee. Met die bouwprijs zit ik onder wat freelancers (€ 800 tot € 4.000) en bureaus (€ 1.500 tot € 5.000) meestal rekenen, omdat ik mijn eerste opdrachten aan het opbouwen ben. U betaalt pas na oplevering en het domein blijft op uw naam.\n\nIk ben benieuwd wat u ervan vindt. U kunt gewoon op deze mail reageren. En heeft u er geen behoefte aan, laat het dan even weten, dan hoort u niets meer van mij.\n\nMet vriendelijke groet,\n\nAfzender Voorbeeld\nVoorbeeld Webstudio · webstudio.example\nKvK 00000000\nafzender@webstudio.example\n",
+  "html": "<div>Beste heer/mevrouw,</div><div><br></div><div>Mijn naam is Afzender Voorbeeld. Ik bouw websites voor ondernemers. Toen ik naar hoveniers rond Voorbeeldhaven keek, kwam ik uw website tegen.</div><div><br></div><div>Uw eigen teksten en foto's zijn een mooie basis. Ik was benieuwd hoe dat eruit zou zien in een nieuw jasje, dus ik heb alvast een voorbeeld gemaakt. Zo ziet de homepage eruit:</div><div><br></div><div>[[AFBEELDING – eerst afwerken, nog niet versturen]]</div><div><br></div><div>Het hele voorbeeld staat op mijn eigen website, zodat u het ook op uw telefoon kunt bekijken: &lt;demo-adres-nog-in-te-vullen&gt;</div><div><br></div><div>Wat u erin terugziet:<br>- de site past zich aan elk scherm aan, of dat nu een telefoon, tablet of laptop is;<br>- uw telefoonnummer bovenaan elke pagina, met één tik te bellen;<br>- een eigen omschrijving voor Google, zodat u meer invloed heeft op wat mensen in de zoekresultaten lezen.</div><div><br></div><div>Het is een eerste opzet (er staat nog een balkje op dat het een voorbeeld is), en de teksten over uw diensten passen we samen aan.</div><div><br></div><div>Wat het kost: € 750 eenmalig voor de complete site. U krijgt alle bestanden mee. Met die bouwprijs zit ik onder wat freelancers (€ 800 tot € 4.000) en bureaus (€ 1.500 tot € 5.000) meestal rekenen, omdat ik mijn eerste opdrachten aan het opbouwen ben. U betaalt pas na oplevering en het domein blijft op uw naam.</div><div><br></div><div>Ik ben benieuwd wat u ervan vindt. U kunt gewoon op deze mail reageren. En heeft u er geen behoefte aan, laat het dan even weten, dan hoort u niets meer van mij.</div><div><br></div><div>Met vriendelijke groet,</div><div><br></div><div>Afzender Voorbeeld<br>Voorbeeld Webstudio · <a href=\"https://webstudio.example\">webstudio.example</a><br>KvK 00000000<br><a href=\"mailto:afzender@webstudio.example\">afzender@webstudio.example</a></div>",
+  "demo": "https://<demo-adres-nog-in-te-vullen>",
+  "demo_bron": "https://<demo-adres-nog-in-te-vullen>",
+  "punten": [
+   "op een telefoon wordt de hele site verkleind weergegeven: knijpen en schuiven om iets te lezen — en het meeste bezoek komt via de telefoon",
+   "de pagina is gebouwd met opmaaktechniek uit de jaren 2000 (<font>-tags); browsers tonen dat steeds slordiger",
+   "onderaan de site staat nog '© 2014'; een bezoeker leest dat als 'hier is al jaren niets aan gedaan'"
+  ],
+  "aandacht": [
+   "geen logo gevonden — bedrijfsnaam staat als tekst",
+   "maar 1 foto's bruikbaar",
+   "diensten zijn standaardteksten voor de branche (stonden niet op hun site)"
+  ],
+  "map": "output\\klanten\\lindelaan-groen",
+  "screenshot": "output\\klanten\\lindelaan-groen\\screens\\index-mobiel.png",
+  "seconden": 14
+ }
+]

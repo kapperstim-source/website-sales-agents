@@ -1,0 +1,3 @@
+Groenhof Tuinen: draft made for info@groenhof-tuinen.example
+Berkenpad Hoveniers: SKIPPED, not an email address: leaflet@1.7.1
+Lindelaan Groen: SKIPPED, already contacted, or a draft exists

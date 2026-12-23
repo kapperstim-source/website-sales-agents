@@ -1,0 +1,41 @@
+{
+ "paginas": {
+  "index.html/desktop": {
+   "status": 200,
+   "fouten": []
+  },
+  "index.html/mobiel": {
+   "status": 200,
+   "fouten": []
+  },
+  "diensten.html/desktop": {
+   "status": 200,
+   "fouten": []
+  },
+  "diensten.html/mobiel": {
+   "status": 200,
+   "fouten": []
+  },
+  "contact.html/desktop": {
+   "status": 200,
+   "fouten": []
+  },
+  "contact.html/mobiel": {
+   "status": 200,
+   "fouten": []
+  },
+  "privacy.html/desktop": {
+   "status": 200,
+   "fouten": []
+  },
+  "privacy.html/mobiel": {
+   "status": 200,
+   "fouten": []
+  }
+ },
+ "kapotte_links": [],
+ "js_fouten": [],
+ "axe_schendingen": [],
+ "horizontale_scroll": [],
+ "ok": true
+}
